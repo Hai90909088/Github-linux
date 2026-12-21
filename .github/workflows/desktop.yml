@@ -15,7 +15,7 @@ jobs:
       - name: Start Modern Ubuntu Desktop
         run: |
           docker run -d --name ubuntu-gui \
-            -p 3000:3000 \
+            -p 3001:3001 \
             -e PUID=1000 \
             -e PGID=1000 \
             -e TZ=Asia/Ho_Chi_Minh \
@@ -27,4 +27,3 @@ jobs:
         run: |
           echo "May ao moi da san sang!"
           sleep 21000
-          
