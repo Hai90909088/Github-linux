@@ -1,0 +1,26 @@
+name: Ubuntu GUI via Tailscale
+on: [workflow_dispatch]
+
+jobs:
+  run-desktop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Connect to Tailscale VPN
+        uses: tailscale/github-action@v3
+        with:
+          oauth-client-id: ""
+          authkey: ${{ secrets.TS_AUTHKEY }}
+          args: --hostname=github-ubuntu
+
+      - name: Start Ubuntu Desktop GUI
+        run: |
+          docker run -d --name ubuntu-gui \
+            -p 6080:6901 \
+            -e VNC_PW=${{ secrets.VNC_PASSWORD }} \
+            consol/ubuntu-xfce-vnc
+
+      - name: Keep Alive (Max 6 hours)
+        run: |
+          echo "May ao da san sang! Hay mo trinh duyet va truy cap: http://github-ubuntu:6080/vnc.html"
+          sleep 21000
+          
