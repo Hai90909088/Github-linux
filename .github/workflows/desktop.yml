@@ -12,15 +12,19 @@ jobs:
           authkey: ${{ secrets.TS_AUTHKEY }}
           args: --hostname=github-ubuntu
 
-      - name: Start Ubuntu Desktop GUI
+      - name: Start Modern Ubuntu Desktop
         run: |
           docker run -d --name ubuntu-gui \
-            -p 6080:6901 \
-            -e VNC_PW=${{ secrets.VNC_PASSWORD }} \
-            consol/ubuntu-xfce-vnc
+            -p 3000:3000 \
+            -e PUID=1000 \
+            -e PGID=1000 \
+            -e TZ=Asia/Ho_Chi_Minh \
+            -e PASSWORD=${{ secrets.VNC_PASSWORD }} \
+            --shm-size="2gb" \
+            lscr.io/linuxserver/webtop:ubuntu-xfce
 
       - name: Keep Alive (Max 6 hours)
         run: |
-          echo "May ao da san sang! Hay mo trinh duyet va truy cap: http://github-ubuntu:6080/vnc.html"
+          echo "May ao moi da san sang!"
           sleep 21000
           
