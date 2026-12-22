@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TailDesk</string>
+    <string name="app_tagline">Ubuntu Desktop qua Tailscale</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Điều khiển</string>
+    <string name="nav_history">Lịch sử</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Bảng điều khiển</string>
+    <string name="dashboard_setup_title">Kết nối máy ảo Ubuntu của bạn</string>
+    <string name="dashboard_setup_subtitle">Nhập thông tin GitHub repo và Personal Access Token để khởi động workflow desktop.yml bằng một chạm.</string>
+    <string name="dashboard_setup_cta">Cấu hình kết nối</string>
+    <string name="dashboard_start_vm">Khởi động Ubuntu</string>
+    <string name="dashboard_starting_vm">Đang gửi lệnh…</string>
+    <string name="dashboard_open_desktop">Mở Desktop</string>
+    <string name="dashboard_stop_vm">Dừng máy ảo</string>
+    <string name="dashboard_stopping_vm">Đang dừng…</string>
+    <string name="dashboard_refresh">Làm mới trạng thái</string>
+    <string name="dashboard_remaining_time">Thời gian còn lại</string>
+    <string name="dashboard_session_limit_caption">Giới hạn phiên %1$d phút (tối đa 6 giờ)</string>
+    <string name="dashboard_expiry_warning_title">Sắp hết thời lượng phiên!</string>
+    <string name="dashboard_expiry_warning_body">Máy ảo sẽ tự tắt sau ít phút nữa. Hãy lưu công việc đang làm trên Ubuntu.</string>
+    <string name="dashboard_boot_progress">Tiến trình khởi động</string>
+    <string name="dashboard_connection_info">Thông tin máy ảo</string>
+    <string name="dashboard_tailscale_tip">Đảm bảo ứng dụng Tailscale VPN trên điện thoại đã bật trước khi mở Desktop.</string>
+    <string name="dashboard_copy_url">Sao chép địa chỉ</string>
+    <string name="dashboard_url_copied">Đã sao chép địa chỉ Tailscale</string>
+
+    <!-- Status Labels -->
+    <string name="status_offline">Đang tắt</string>
+    <string name="status_queued">Đang xếp hàng</string>
+    <string name="status_booting_vpn">Đang kết nối Tailscale VPN</string>
+    <string name="status_booting_desktop">Đang khởi tạo Ubuntu XFCE</string>
+    <string name="status_ready">Sẵn sàng kết nối</string>
+    <string name="status_cancelling">Đang dừng máy ảo</string>
+    <string name="status_success">Hoàn thành</string>
+    <string name="status_cancelled">Đã hủy</string>
+    <string name="status_failure">Lỗi</string>
+    <string name="status_timed_out">Hết thời gian</string>
+    <string name="status_unknown">Không xác định</string>
+
+    <!-- Stop Dialog -->
+    <string name="dialog_stop_title">Dừng máy ảo Ubuntu?</string>
+    <string name="dialog_stop_message">Hành động này sẽ hủy phiên GitHub Actions #%1$d ngay lập tức. Mọi dữ liệu chưa lưu trong máy ảo sẽ mất.</string>
+    <string name="dialog_stop_confirm">Dừng ngay</string>
+    <string name="dialog_cancel">Hủy bỏ</string>
+
+    <!-- History -->
+    <string name="history_title">Lịch sử chạy</string>
+    <string name="history_empty_title">Chưa có phiên chạy nào</string>
+    <string name="history_empty_subtitle">Khi bạn khởi động Ubuntu Desktop, toàn bộ lịch sử chạy workflow sẽ hiển thị tại đây.</string>
+    <string name="history_not_configured">Hãy cấu hình GitHub repo ở mục Cài đặt để xem lịch sử chạy workflow.</string>
+    <string name="history_run_number">Phiên #%1$d</string>
+    <string name="history_steps_title">Chi tiết các bước</string>
+    <string name="history_loading_steps">Đang tải chi tiết các bước…</string>
+    <string name="history_no_steps">Chưa có thông tin từng bước.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cấu hình kết nối</string>
+    <string name="settings_github_section">GitHub Actions</string>
+    <string name="settings_tailscale_section">Tailscale &amp; Phiên làm việc</string>
+    <string name="settings_owner_label">GitHub Owner (tên tài khoản/tổ chức)</string>
+    <string name="settings_repo_label">Tên Repository</string>
+    <string name="settings_workflow_label">Tệp Workflow</string>
+    <string name="settings_branch_label">Nhánh (Branch)</string>
+    <string name="settings_token_label">GitHub Personal Access Token (PAT)</string>
+    <string name="settings_token_helper">Cần quyền Actions (Read &amp; Write). Token được mã hóa bằng Android Keystore trên thiết bị.</string>
+    <string name="settings_url_label">Địa chỉ Webtop qua Tailscale</string>
+    <string name="settings_url_helper">Mặc định khớp với desktop.yml: https://github-ubuntu:3001</string>
+    <string name="settings_limit_label">Thời lượng phiên (phút)</string>
+    <string name="settings_limit_helper">Workflow hiện tại chạy sleep 21000 (~350 phút, giới hạn GitHub là 360 phút).</string>
+    <string name="settings_alert_title">Cảnh báo trước khi tắt 15 phút</string>
+    <string name="settings_alert_subtitle">Gửi thông báo nhắc lưu dữ liệu khi phiên Ubuntu sắp hết giờ.</string>
+    <string name="settings_verify_save">Kiểm tra &amp; Lưu</string>
+    <string name="settings_save_only">Lưu cấu hình</string>
+    <string name="settings_verifying">Đang kiểm tra kết nối…</string>
+    <string name="settings_saved_success">Đã lưu cấu hình thành công</string>
+    <string name="settings_verified_success">Kết nối GitHub hợp lệ! Đã lưu cấu hình.</string>
+    <string name="settings_reset_defaults">Khôi phục giá trị mặc định</string>
+    <string name="settings_show_token">Hiện token</string>
+    <string name="settings_hide_token">Ẩn token</string>
+
+    <!-- Desktop Viewer -->
+    <string name="viewer_title">Ubuntu Desktop</string>
+    <string name="viewer_connecting">Đang kết nối tới Ubuntu qua Tailscale…</string>
+    <string name="viewer_error_title">Không thể kết nối máy ảo</string>
+    <string name="viewer_error_hint">Kiểm tra lại ứng dụng Tailscale VPN trên điện thoại đã bật chưa, và đảm bảo workflow đã hoàn tất bước khởi tạo Ubuntu Desktop.</string>
+    <string name="viewer_retry">Thử kết nối lại</string>
+    <string name="viewer_back">Quay lại</string>
+    <string name="viewer_reload">Tải lại trang</string>
+    <string name="viewer_keyboard">Bật/tắt bàn phím</string>
+    <string name="viewer_toggle_shortcuts">Ẩn/hiện thanh phím tắt</string>
+    <string name="viewer_ssl_title">Xác nhận chứng chỉ HTTPS tự ký</string>
+    <string name="viewer_ssl_message">Máy chủ Tailscale (%1$s) đang sử dụng chứng chỉ HTTPS tự ký của Webtop (cổng 3001). Bạn có muốn tin cậy và tiếp tục kết nối không?</string>
+    <string name="viewer_ssl_trust">Tin cậy &amp; Tiếp tục</string>
+    <string name="viewer_ssl_cancel">Hủy kết nối</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Cảnh báo thời lượng máy ảo</string>
+    <string name="notif_channel_desc">Thông báo khi phiên Ubuntu Desktop trên GitHub Actions sắp hết 6 giờ.</string>
+    <string name="notif_expiry_title">Ubuntu Desktop sắp hết giờ</string>
+    <string name="notif_expiry_body">Phiên #%1$d chỉ còn khoảng %2$d phút trước khi tự động tắt. Hãy lưu công việc của bạn!</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_hero_illustration">Minh họa kết nối máy ảo Ubuntu qua mạng Tailscale</string>
+    <string name="cd_refresh">Làm mới</string>
+    <string name="cd_stop_run">Dừng phiên chạy này</string>
+    <string name="cd_expand_steps">Xem chi tiết các bước</string>
+    <string name="cd_collapse_steps">Thu gọn chi tiết các bước</string>
+</resources>

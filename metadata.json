@@ -1,0 +1,6 @@
+{
+  "name": "TailDesk",
+  "description": "Ứng dụng Android điều khiển, theo dõi đếm ngược 6 giờ và kết nối toàn màn hình tới Ubuntu Desktop chạy qua GitHub Actions và Tailscale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
